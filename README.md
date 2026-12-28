@@ -1,5 +1,3 @@
-<img width="2172" height="724" alt="62dc0b76-0fd0-412d-b290-0a56c7076b5d" src="https://github.com/user-attachments/assets/ca64813f-8e0c-411b-90bf-de859fe923b5" />
-
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Hey+%F0%9F%91%8B%2C+I'm+Harsha+R;First-Year+CSE+Student+%40+BMSCE;Exploring+DSA%2C+CP+%26+Web+Development;Learning%2C+Building+%26+Solving+Problems" alt="Typing SVG" />
 
